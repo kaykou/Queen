@@ -1,0 +1,6 @@
+{
+  "name": "Queen Boutique",
+  "description": "Premium modern e-commerce website for a fashion boutique selling women's clothing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
